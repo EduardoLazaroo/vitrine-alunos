@@ -267,7 +267,7 @@ body {
     font-weight: 900;
     letter-spacing: -0.02em;
     line-height: 1.1;
-    background: linear-gradient(135deg, #0f172a 20%, #4f46e5 60%, #7c3aed 100%);
+    background: linear-gradient(135deg, var(--title-gradient-start) 20%, #4f46e5 60%, #7c3aed 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     margin-bottom: 0.75rem;
@@ -1058,6 +1058,10 @@ body {
     .theme-toggle-btn {
         width: 42px;
         height: 42px;
+    }
+    /* Reserva espaço para o botão de tema não sobrepor o selo do cabeçalho */
+    .header {
+        padding-top: 2.75rem;
     }
     .theme-icon {
         width: 18px;
