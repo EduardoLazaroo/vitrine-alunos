@@ -1,5 +1,7 @@
 # Vitrine de Alunos
 
+![Vitrine de Alunos](docs/thumbnail.webp)
+
 Portal estático e responsivo que reúne os projetos web dos estudantes do Ensino Médio com Itinerário Técnico em Desenvolvimento de Sistemas da **Escola Estadual Monsenhor Bicudo**, criado para a Exposição de Tecnologia de 2026.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
